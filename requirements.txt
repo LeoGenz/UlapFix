@@ -1,0 +1,8 @@
+typer>=0.12
+rich>=13
+pillow>=10
+requests>=2.31
+folium>=0.15
+astral>=3.2
+pyproj>=3.6
+openlocationcode>=1.0.1
