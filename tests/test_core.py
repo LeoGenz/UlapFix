@@ -152,3 +152,8 @@ def test_sun_forward_and_reverse():
 def test_case_traversal(name):
     with pytest.raises(UlapError):
         case_dir(name)
+
+
+def test_binary_noise_is_not_a_flag():
+    data = "pc{�h=.J} ׍ ab{éééé} ok{real_flag}".encode()
+    assert scan.scan_strings(data, None)[0] == ["ok{real_flag}"]

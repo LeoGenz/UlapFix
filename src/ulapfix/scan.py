@@ -19,7 +19,8 @@ from ulapfix.clues import COORD_TEXT, URL, classify
 from ulapfix.core import Marker, Result, UlapError
 
 MAX_BYTES = 50 * 1024 * 1024
-DEFAULT_FLAG = r"[A-Za-z0-9_]{2,20}\{[^{}\r\n]{2,120}\}"
+# Printable ASCII only, so compressed image bytes are not reported as flags.
+DEFAULT_FLAG = r"[A-Za-z0-9_]{2,20}\{[\x20-\x7a\x7c\x7e]{4,120}\}"
 
 
 def url_links(url: str) -> list[tuple[str, str]]:
