@@ -1,6 +1,12 @@
-# 🧭 UlapFix
+# 🧭 UlapFix: OSINT and geolocation tool for CTFs
 
 **From a CTF photo or clue to coordinates, map and pivot links in one command.** By **UL4P**.
+
+UlapFix is a free, open-source Python CLI for **CTF OSINT** and **GEOINT**: image EXIF and GPS
+metadata, OCR clues, OpenStreetMap proximity search, sun and shadow chronolocation, coordinate
+conversion and reverse image search links.
+
+📖 **[Full user guide, troubleshooting and FAQ](docs/GUIDE.md)**
 
 ## Install
 
@@ -43,7 +49,7 @@ Every command also takes `--open`, `--save <case_name>`, `--json`, `--no-banner`
 `--save` writes `results.json`, `summary.md` and, when there are locations, `map.html` to
 `cases/<case_name>/`. Without it, `map.html` goes in the current folder.
 
-## `find` keywords
+## Find keywords
 
 In `find`, every other clue must be within `--within` metres (default 150) of the **first** one.
 Raw OSM tags such as `shop=bakery` also work. `--preview` sends nothing.

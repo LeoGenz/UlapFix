@@ -74,7 +74,7 @@ def parse_coords(text: str) -> tuple[float, float]:
         try:
             import mgrs
         except ImportError as exc:
-            raise UlapError('MGRS needs an extra: pip install "ulapfix[geo]"') from exc
+            raise UlapError('MGRS needs an extra: from the UlapFix folder run: pip install -e ".[geo]"') from exc
         lat, lon = mgrs.MGRS().toLatLon(text.replace(" ", "").upper())
         return check(lat, lon)
     raise UlapError(f"Could not read coordinates from: {text!r}")
