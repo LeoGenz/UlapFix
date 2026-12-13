@@ -60,6 +60,9 @@ sudo apt install libimage-exiftool-perl tesseract-ocr
 ```
 
 **Update a source install:** `git pull`, then `pip install -e .` again.
+**Missing extra?** Installed from PyPI: `pip install "ulapfix[ocr,geo]"`.
+With pipx: `pipx install --force "ulapfix[ocr,geo]"`.
+
 **Uninstall:** `pip uninstall ulapfix`.
 
 ## Quick start
