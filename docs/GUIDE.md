@@ -9,7 +9,20 @@ challenges, made by **UL4P**.
 
 ## Install
 
-You need Python 3.11 or newer and Git.
+You need Python 3.11 or newer.
+
+The quickest way is from PyPI:
+
+```bash
+pip install ulapfix            # or: pipx install ulapfix
+pip install "ulapfix[ocr,geo]"  # with the optional extras
+```
+
+To update, run `pip install -U ulapfix` (or `pipx upgrade ulapfix`).
+
+### From source
+
+For development or unreleased changes, you also need Git.
 
 ```bash
 git clone https://github.com/LeoGenz/UlapFix
@@ -46,7 +59,7 @@ Optional programs on Kali or Debian:
 sudo apt install libimage-exiftool-perl tesseract-ocr
 ```
 
-**Update:** `git pull`, then `pip install -e .` again.
+**Update a source install:** `git pull`, then `pip install -e .` again.
 **Uninstall:** `pip uninstall ulapfix`.
 
 ## Quick start

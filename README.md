@@ -6,17 +6,18 @@ UlapFix is a free, open-source Python CLI for **CTF OSINT** and **GEOINT**: imag
 metadata, OCR clues, OpenStreetMap proximity search, sun and shadow chronolocation, coordinate
 conversion and reverse image search links.
 
-📖 **[Full user guide, troubleshooting and FAQ](docs/GUIDE.md)**
+📖 **[Full user guide, troubleshooting and FAQ](https://github.com/LeoGenz/UlapFix/blob/main/docs/GUIDE.md)**
 
 ## Install
 
 Needs Python 3.11 or newer.
 
 ```bash
-git clone https://github.com/LeoGenz/UlapFix && cd UlapFix
-python3 -m venv .venv && . .venv/bin/activate
-pip install -e .            # extras: pip install -e ".[ocr,geo,dev]"
+pip install ulapfix              # extras: pip install "ulapfix[ocr,geo]"
 ```
+
+On Kali or Debian, system Python blocks global installs, so use [pipx](https://pipx.pypa.io/):
+`pipx install ulapfix`. To work on the code, clone the repo and run `pip install -e ".[dev]"`.
 
 Optional, on Kali or Debian:
 
