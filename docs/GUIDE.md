@@ -187,6 +187,7 @@ Set these as environment variables. UlapFix does not load `.env` files.
 | `Not a file, image URL or coordinate pair` | Check the path and quote it |
 | `install exiftool for deeper metadata` | Optional; install it with the command under [Install](#install) |
 | `OCR needs ...` | Install the `ocr` extra and Tesseract |
+| `Got unexpected extra argument` | Put quotes around coordinates, paths and flag templates |
 | `No place found` | Add the country, such as `"Springfield, USA"`, or use a box |
 | `Could not look up the area` or `Overpass query failed` | Check your connection, wait a minute, use a smaller area, or try `--preview` |
 | The flag has the wrong number of decimals | Change `.4f` to the precision you need |

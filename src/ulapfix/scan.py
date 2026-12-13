@@ -160,7 +160,8 @@ def ocr(image: Image.Image) -> str:
     try:
         import pytesseract
     except ImportError as exc:
-        raise UlapError('OCR needs an extra: from the UlapFix folder run: pip install -e ".[ocr]"') from exc
+        hint = 'OCR needs an extra. In the UlapFix folder run: pip install -e ".[ocr]"'
+        raise UlapError(hint) from exc
     if not shutil.which("tesseract"):
         raise UlapError("OCR needs the tesseract program (apt install tesseract-ocr).")
     from PIL import ImageEnhance, ImageOps
